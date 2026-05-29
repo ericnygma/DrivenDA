@@ -1,0 +1,26 @@
+{
+  "name": "driven",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Driven production MVP monorepo: dispatcher web, driver mobile, shared trip lifecycle, and Supabase backend.",
+  "packageManager": "npm@11.12.1",
+  "scripts": {
+    "dev:web": "npm run dev --workspace @driven/web",
+    "dev:mobile": "npm run start --workspace @driven/mobile",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "typecheck": "turbo typecheck",
+    "test:shared": "npm run test --workspace @driven/shared",
+    "supabase:functions:serve": "supabase functions serve",
+    "supabase:db:push": "supabase db push"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  }
+}

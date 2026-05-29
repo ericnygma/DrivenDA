@@ -1,0 +1,36 @@
+project_id = "driven-mvp"
+
+[api]
+enabled = true
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+major_version = 15
+
+[realtime]
+enabled = true
+
+[studio]
+enabled = true
+api_url = "http://127.0.0.1:54321"
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["exp://127.0.0.1:8081"]
+jwt_expiry = 28800
+enable_signup = false
+
+[functions.notify-on-assignment]
+verify_jwt = true
+
+[functions.apply-trip-transition]
+verify_jwt = true
+
+[functions.dispatcher-override]
+verify_jwt = true
+
+[functions.post-trip-finalize]
+verify_jwt = true

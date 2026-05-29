@@ -1,0 +1,14 @@
+node_modules
+.turbo
+.next
+dist
+build
+.expo
+.vercel
+.env
+.env.*
+!.env.example
+coverage
+*.tsbuildinfo
+*.log
+.DS_Store

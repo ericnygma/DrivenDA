@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Driven Driver",
+    "slug": "driven-driver",
+    "scheme": "driven-driver",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": ["expo-router", "expo-notifications", "expo-location"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.driven.driver"
+    },
+    "android": {
+      "package": "com.driven.driver"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "driven-driver-mvp"
+      }
+    }
+  }
+}

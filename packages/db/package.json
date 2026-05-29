@@ -1,0 +1,14 @@
+{
+  "name": "@driven/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"database tests require Supabase CLI/local stack\""
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@driven/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "build": "expo export",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"mobile integration tests pending device harness\""
+  },
+  "dependencies": {
+    "@driven/shared": "file:../../packages/shared",
+    "@driven/ui": "file:../../packages/ui",
+    "@react-native-async-storage/async-storage": "^2.1.2",
+    "@react-native-community/netinfo": "^11.4.1",
+    "@supabase/supabase-js": "^2.49.8",
+    "expo": "~53.0.9",
+    "expo-location": "~18.1.5",
+    "expo-notifications": "~0.31.2",
+    "expo-router": "~5.0.7",
+    "expo-sqlite": "~15.2.10",
+    "expo-task-manager": "~13.1.5",
+    "react": "19.0.0",
+    "react-native": "0.79.2",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.10.0",
+    "zod": "^3.25.28"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.12",
+    "typescript": "^5.8.3"
+  }
+}
